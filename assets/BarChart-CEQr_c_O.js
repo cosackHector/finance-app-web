@@ -1,1 +1,0 @@
-import{st as e,ut as t}from"./index-CoXTkxL1.js";import{L as n,i}from"./Charts-BWDEnovc.js";var r=t(e()),a=[`axis`,`item`],o=r.forwardRef((e,t)=>r.createElement(i,{chartName:`BarChart`,defaultTooltipEventType:`axis`,validateTooltipEventTypes:a,tooltipPayloadSearcher:n,categoricalChartProps:e,ref:t}));export{o as t};
