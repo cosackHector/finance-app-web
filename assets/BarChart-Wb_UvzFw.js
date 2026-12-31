@@ -1,0 +1,1 @@
+import{st as e,ut as t}from"./index-Bv8fQWEA.js";import{L as n,i}from"./Charts-B5SMgV_A.js";var r=t(e()),a=[`axis`,`item`],o=r.forwardRef((e,t)=>r.createElement(i,{chartName:`BarChart`,defaultTooltipEventType:`axis`,validateTooltipEventTypes:a,tooltipPayloadSearcher:n,categoricalChartProps:e,ref:t}));export{o as t};
