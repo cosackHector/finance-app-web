@@ -1,104 +1,2128 @@
 {
   "quotes": [
-    {"id": 1, "text": "Пенни, сэкономленная, — это пенни, заработанная.", "author": "Бенджамин Франклин"},
-    {"id": 2, "text": "Лучшая инвестиция, которую можно сделать, — инвестиция в себя.", "author": "Уоррен Баффетт"},
-    {"id": 3, "text": "Цена — это то, что вы платите. Ценность — это то, что вы получаете.", "author": "Уоррен Баффетт"},
-    {"id": 4, "text": "Финансовый успех — это долгая игра.", "author": "Уоррен Баффетт"},
-    {"id": 5, "text": "Финансовая свобода начинается с решения откладывать сегодня, чтобы жить свободно завтра."},
-    {"id": 6, "text": "Не копить — инвестируй: накопления без роста не защищают от кризиса."},
-    {"id": 7, "text": "Баланс — не 50/50, а то, что позволяет спокойно спать по ночам."},
-    {"id": 8, "text": "Каждый рубль, отложенный сейчас, — это шаг к свободе через год."},
-    {"id": 9, "text": "Сначала заплати себе — потом остальное."},
-    {"id": 10, "text": "Доверяйте цифрам, а не эмоциям: бюджет прост и честен."},
-    {"id": 11, "text": "Финансовая дисциплина важнее дохода."},
-    {"id": 12, "text": "Инвестиции в себя: здоровье, знания, навыки — главный капитал."},
-    {"id": 13, "text": "Экономия — это искусство платить себе в первую очередь."},
-    {"id": 14, "text": "Начни с малого: маленькие отложывания складываются в большую свободу."},
-    {"id": 15, "text": "Деньги — инструмент свободы, а не цель сами по себе."},
-    {"id": 16, "text": "Планируй бюджет, чтобы не планировать в последнюю очередь."},
-    {"id": 17, "text": "Свободный месяц возможен только при дисциплине в текущем."},
-    {"id": 18, "text": "Финансовый учёт показывает правду, а не надежду."},
-    {"id": 19, "text": "Откладывай первым делом, потом расходуй остальное."},
-    {"id": 20, "text": "Накопление — это мужество ежедневно."},
-    {"id": 21, "text": "Без финансовой грамотности нет свободы выбора."},
-    {"id": 22, "text": "Каждый год без инвестиций — это потерянный фрагмент свободы."},
-    {"id": 23, "text": "Считай свои траты, чтобы контролировать свои деньги."},
-    {"id": 24, "text": "Самый богатый человек — тот, кто контролирует свои расходы."},
-    {"id": 25, "text": "Инвестиции — это покупка будущего у тех, кто не купил его."},
-    {"id": 26, "text": "Не трать больше, чем заработал, а зарабатывай больше, чем тратил."},
-    {"id": 27, "text": "Финансовый план без исполнения — это только список желаний."},
-    {"id": 28, "text": "Откладывай 10% — и это уже свобода."},
-    {"id": 29, "text": "Доверяй цифрам своего бюджета, а не обещаниям."},
-    {"id": 30, "text": "Порядок в расходах приносит свободу."},
-    {"id": 31, "text": "Помни: 90% богатства создаётся из 10% дисциплины."},
-    {"id": 32, "text": "Начинай копить, когда ещё есть что копить."},
-    {"id": 33, "text": "Бюджет — это карта, а не ограничение."},
-    {"id": 34, "text": "Каждый урок финансовой грамотности — шаг к свободе."},
-    {"id": 35, "text": "Не ищи богатство, создавай его через решения."},
-    {"id": 36, "text": "Финансовая свобода — это способность выбирать, а не желать."},
-    {"id": 37, "text": "Сберегай не остатки, а время свободы."},
-    {"id": 38, "text": "Дисциплина в расходах даёт свободу в жизни."},
-    {"id": 39, "text": "Сначала просчитай, потом трать."},
-    {"id": 40, "text": "Начисление отвечает на вопрос «что если?»."},
-    {"id": 41, "text": "Ценность денег видна только в спокойствии."},
-    {"id": 42, "text": "Финансовая грамотность — это навык, который можно развить."},
-    {"id": 43, "text": "Откладывай больше, когда жизнь кажется тяжёлой."},
-    {"id": 44, "text": "Богатство — это не то, сколько ты заработал, а сколько осталось."},
-    {"id": 45, "text": "Совершать выборы сегодня — инвестировать в свободу."},
-    {"id": 46, "text": "Каждый рубль, вложенный с умом, — это капитал свободы."},
-    {"id": 47, "text": "Не гонись за большими тратами — гонись за свободой."},
-    {"id": 48, "text": "Финансовый учёт — это зеркало вашей реальности."},
-    {"id": 49, "text": "Начинай копить, когда ещё можешь себе позволить."},
-    {"id": 50, "text": "Свобода возможна только через порядок в учёте."},
-    {"id": 51, "text": "Дисциплина в учёте — залог финансовой тишины."},
-    {"id": 52, "text": "Каждый рубль, вложенный в образование, — вложение в свободу."},
-    {"id": 53, "text": "Не трать время на сомнения, а трать его на накопление."},
-    {"id": 54, "text": "Баланс между доходами и расходами даёт свободу выбора."},
-    {"id": 55, "text": "Свобода выбора возможна только при знании своих финансов."},
-    {"id": 56, "text": "Инвестиции в будущее требуют действий сегодня."},
-    {"id": 57, "text": "Сумма всех небольших откладываний = великая свобода."},
-    {"id": 58, "text": "Финансовый учёт показывает путь к мечте."},
-    {"id": 59, "text": "Не откладывай всё сразу, но откладывай что-то."},
-    {"id": 60, "text": "Помни: деньги могут уйти, а навыки останутся."},
-    {"id": 61, "text": "Свобода — это когда расходы работают на вас, а не против вас."},
-    {"id": 62, "text": "Каждый правильный выбор сегодня — инвестиция в свободу."},
-    {"id": 63, "text": "Бюджет — это свобода от внезапных проблем."},
-    {"id": 64, "text": "Начинай с главного: откладывай первым."},
-    {"id": 65, "text": "Секрет финансовой стабильности — в регулярных действиях."},
-    {"id": 66, "text": "Не гонись за быстрыми деньгами — гонись за свободой."},
-    {"id": 67, "text": "Финансовая грамотность = свобода."},
-    {"id": 68, "text": "Каждый урок экономики — шаг к финансовой свободе."},
-    {"id": 69, "text": "Сберегай, когда хочешь выбирать."},
-    {"id": 70, "text": "Цифры говорят правду о вашем финансовом состоянии."},
-    {"id": 71, "text": "Начни с малого, но начни."},
-    {"id": 72, "text": "Дисциплина в расходах — свобода в жизни."},
-    {"id": 73, "text": "Учёт без порядка — пустой счёт."},
-    {"id": 74, "text": "Каждый рубль, вложенный в будущее, — это свобода сегодня."},
-    {"id": 75, "text": "Не сравнивай своё начало с чужим пиком."},
-    {"id": 76, "text": "Копи, пока можешь, — потом будет поздно."},
-    {"id": 77, "text": "Помни: 1% дисциплины даёт 99% результата."},
-    {"id": 78, "text": "Откладывай больше, когда жизнь кажется тяжёлой."},
-    {"id": 79, "text": "Финансовый учёт — это зеркало реальности."},
-    {"id": 80, "text": "Сумма небольших действий = великая свобода."},
-    {"id": 81, "text": "Лучше отложить часть, чем ничего."},
-    {"id": 82, "text": "Секрет финансового благополучия — регулярность."},
-    {"id": 83, "text": "Свобода — это отсутствие необходимости откладываться в последнюю минуту."},
-    {"id": 84, "text": "Правильный выбор сегодня — инвестиция в свободу завтра."},
-    {"id": 85, "text": "Бюджет — защита от внезапных проблем."},
-    {"id": 86, "text": "Главное — начать откладывать."},
-    {"id": 87, "text": "Регулярность накоплений рождает стабильность."},
-    {"id": 88, "text": "Свобода доступна тем, кто готов планировать."},
-    {"id": 89, "text": "Финансовая грамотность = свобода выбора."},
-    {"id": 90, "text": "Экономика денег учит главному: планировать."},
-    {"id": 91, "text": "Каждое решение бюджета — выбор свободы."},
-    {"id": 92, "text": "Учёт без честности бесполезен."},
-    {"id": 93, "text": "Маленький старт сегодня — большая свобода завтра."},
-    {"id": 94, "text": "Свобода в жизни начинается с дисциплины в расходах."},
-    {"id": 95, "text": "Финансовая грамотность без практики не работает."},
-    {"id": 96, "text": "Откладывай, когда можешь, — потом будет поздно."},
-    {"id": 97, "text": "Каждый урок бухгалтерии приближает свободу."},
-    {"id": 98, "text": "Не откладывай всё, но откладывай регулярно."},
-    {"id": 99, "text": "Секрет накоплений — в повторении."},
-    {"id": 100, "text": "Свобода рождается из дисциплины в расходах."}
+    {
+      "id": 1,
+      "text": "Сэкономленный пенни — это заработанный пенни.",
+      "author": "Бенджамин Франклин",
+      "translations": {
+        "en": {
+          "text": "A penny saved is a penny earned.",
+          "author": "Benjamin Franklin"
+        },
+        "es": {
+          "text": "Un penique ahorrado es un penique ganado.",
+          "author": "Benjamin Franklin"
+        },
+        "de": {
+          "text": "Ein gesparter Penny ist ein verdienter Penny.",
+          "author": "Benjamin Franklin"
+        },
+        "fr": {
+          "text": "Un sou économisé est un sou gagné.",
+          "author": "Benjamin Franklin"
+        },
+        "zh": {
+          "text": "省下的一分钱就是赚到的一分钱。",
+          "author": "本杰明·富兰克林"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "text": "Лучшая инвестиция, которую можно сделать, — инвестиция в себя.",
+      "author": "Уоррен Баффетт",
+      "translations": {
+        "en": {
+          "text": "The best investment you can make is an investment in yourself.",
+          "author": "Warren Buffett"
+        },
+        "es": {
+          "text": "La mejor inversión que puedes hacer es invertir en ti mismo.",
+          "author": "Warren Buffett"
+        },
+        "de": {
+          "text": "Die beste Investition, die Sie tätigen können, ist eine Investition in sich selbst.",
+          "author": "Warren Buffett"
+        },
+        "fr": {
+          "text": "Le meilleur investissement que vous puissiez faire est d’investir en vous-même.",
+          "author": "Warren Buffett"
+        },
+        "zh": {
+          "text": "你能做的最好的投资，就是投资自己。",
+          "author": "沃伦·巴菲特"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "text": "Цена — это то, что вы платите. Ценность — это то, что вы получаете.",
+      "author": "Уоррен Баффетт",
+      "translations": {
+        "en": {
+          "text": "Price is what you pay. Value is what you get.",
+          "author": "Warren Buffett"
+        },
+        "es": {
+          "text": "El precio es lo que pagas. El valor es lo que obtienes.",
+          "author": "Warren Buffett"
+        },
+        "de": {
+          "text": "Der Preis ist, was Sie zahlen. Der Wert ist, was Sie bekommen.",
+          "author": "Warren Buffett"
+        },
+        "fr": {
+          "text": "Le prix est ce que vous payez. La valeur est ce que vous recevez.",
+          "author": "Warren Buffett"
+        },
+        "zh": {
+          "text": "价格是你付出的，价值是你得到的。",
+          "author": "沃伦·巴菲特"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "text": "Финансовый успех — это долгая игра.",
+      "author": "Уоррен Баффетт",
+      "translations": {
+        "en": {
+          "text": "Financial success is a long game.",
+          "author": "Warren Buffett"
+        },
+        "es": {
+          "text": "El éxito financiero es una carrera de largo plazo.",
+          "author": "Warren Buffett"
+        },
+        "de": {
+          "text": "Finanzieller Erfolg ist ein langes Spiel.",
+          "author": "Warren Buffett"
+        },
+        "fr": {
+          "text": "La réussite financière est une course de longue haleine.",
+          "author": "Warren Buffett"
+        },
+        "zh": {
+          "text": "财务成功是一场长期的游戏。",
+          "author": "沃伦·巴菲特"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "text": "Финансовая свобода начинается с решения откладывать сегодня, чтобы жить свободно завтра.",
+      "translations": {
+        "en": {
+          "text": "Financial freedom begins with the decision to save today so you can live freely tomorrow."
+        },
+        "es": {
+          "text": "La libertad financiera empieza con la decisión de ahorrar hoy para vivir con libertad mañana."
+        },
+        "de": {
+          "text": "Finanzielle Freiheit beginnt mit der Entscheidung, heute zu sparen, um morgen frei zu leben."
+        },
+        "fr": {
+          "text": "La liberté financière commence par la décision d’épargner aujourd’hui pour vivre libre demain."
+        },
+        "zh": {
+          "text": "财务自由始于今天储蓄的决定，以便明天自由生活。"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "text": "Не просто копи — инвестируй: накопления без роста не защищают от кризиса.",
+      "translations": {
+        "en": {
+          "text": "Don’t just save — invest: savings without growth won’t protect you from a crisis."
+        },
+        "es": {
+          "text": "No solo ahorres: invierte. Los ahorros sin crecimiento no te protegen de una crisis."
+        },
+        "de": {
+          "text": "Sparen Sie nicht nur – investieren Sie: Ersparnisse ohne Wachstum schützen nicht vor einer Krise."
+        },
+        "fr": {
+          "text": "Ne vous contentez pas d’épargner : investissez. Une épargne sans croissance ne protège pas d’une crise."
+        },
+        "zh": {
+          "text": "不要只存钱，要投资：没有增长的储蓄无法抵御危机。"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "text": "Баланс — не 50/50, а то, что позволяет спокойно спать по ночам.",
+      "translations": {
+        "en": {
+          "text": "Balance isn’t 50/50 — it’s whatever lets you sleep soundly at night."
+        },
+        "es": {
+          "text": "El equilibrio no es 50/50, sino lo que te permite dormir tranquilo por las noches."
+        },
+        "de": {
+          "text": "Balance ist nicht 50/50, sondern das, was Ihnen nachts ruhigen Schlaf ermöglicht."
+        },
+        "fr": {
+          "text": "L’équilibre n’est pas 50/50 : c’est ce qui vous permet de dormir tranquillement la nuit."
+        },
+        "zh": {
+          "text": "平衡不是五五开，而是能让你晚上安然入睡的状态。"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "text": "Каждый рубль, отложенный сейчас, — это шаг к свободе через год.",
+      "translations": {
+        "en": {
+          "text": "Every ruble saved today is a step toward freedom a year from now."
+        },
+        "es": {
+          "text": "Cada rublo ahorrado hoy es un paso hacia la libertad dentro de un año."
+        },
+        "de": {
+          "text": "Jeder Rubel, den Sie heute sparen, ist ein Schritt zur Freiheit in einem Jahr."
+        },
+        "fr": {
+          "text": "Chaque rouble épargné aujourd’hui est un pas vers la liberté dans un an."
+        },
+        "zh": {
+          "text": "今天存下的每一卢布，都是迈向一年后自由的一步。"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "text": "Сначала заплати себе — потом остальное.",
+      "translations": {
+        "en": {
+          "text": "Pay yourself first — then take care of the rest."
+        },
+        "es": {
+          "text": "Págate primero a ti mismo y luego ocúpate del resto."
+        },
+        "de": {
+          "text": "Zahlen Sie zuerst sich selbst – und dann den Rest."
+        },
+        "fr": {
+          "text": "Payez-vous d’abord, puis occupez-vous du reste."
+        },
+        "zh": {
+          "text": "先付给自己，再处理其他开支。"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "text": "Доверяйте цифрам, а не эмоциям: бюджет прост и честен.",
+      "translations": {
+        "en": {
+          "text": "Trust the numbers, not your emotions: a budget is simple and honest."
+        },
+        "es": {
+          "text": "Confía en los números, no en las emociones: el presupuesto es simple y honesto."
+        },
+        "de": {
+          "text": "Vertrauen Sie Zahlen statt Emotionen: Ein Budget ist einfach und ehrlich."
+        },
+        "fr": {
+          "text": "Faites confiance aux chiffres, pas aux émotions : un budget est simple et honnête."
+        },
+        "zh": {
+          "text": "相信数字，而不是情绪：预算简单而诚实。"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "text": "Финансовая дисциплина важнее дохода.",
+      "translations": {
+        "en": {
+          "text": "Financial discipline matters more than income."
+        },
+        "es": {
+          "text": "La disciplina financiera importa más que los ingresos."
+        },
+        "de": {
+          "text": "Finanzielle Disziplin ist wichtiger als das Einkommen."
+        },
+        "fr": {
+          "text": "La discipline financière compte plus que le revenu."
+        },
+        "zh": {
+          "text": "财务纪律比收入更重要。"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "text": "Инвестиции в себя — здоровье, знания, навыки — главный капитал.",
+      "translations": {
+        "en": {
+          "text": "Investing in yourself — health, knowledge, skills — is your main capital."
+        },
+        "es": {
+          "text": "Invertir en ti —salud, conocimientos, habilidades— es tu principal capital."
+        },
+        "de": {
+          "text": "In sich selbst zu investieren – Gesundheit, Wissen, Fähigkeiten – ist Ihr wichtigstes Kapital."
+        },
+        "fr": {
+          "text": "Investir en soi — santé, connaissances, compétences — est votre principal capital."
+        },
+        "zh": {
+          "text": "投资自己——健康、知识、技能——才是最重要的资本。"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "text": "Экономия — это искусство платить себе в первую очередь.",
+      "translations": {
+        "en": {
+          "text": "Saving is the art of paying yourself first."
+        },
+        "es": {
+          "text": "Ahorrar es el arte de pagarte primero a ti mismo."
+        },
+        "de": {
+          "text": "Sparen ist die Kunst, zuerst sich selbst zu bezahlen."
+        },
+        "fr": {
+          "text": "Épargner, c’est l’art de se payer soi-même en premier."
+        },
+        "zh": {
+          "text": "储蓄就是先付给自己的艺术。"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "text": "Начни с малого: маленькие откладывания складываются в большую свободу.",
+      "translations": {
+        "en": {
+          "text": "Start small: little savings add up to big freedom."
+        },
+        "es": {
+          "text": "Empieza poco a poco: los pequeños ahorros se convierten en una gran libertad."
+        },
+        "de": {
+          "text": "Fangen Sie klein an: Kleine Rücklagen summieren sich zu großer Freiheit."
+        },
+        "fr": {
+          "text": "Commencez petit : de petites économies s’additionnent pour devenir une grande liberté."
+        },
+        "zh": {
+          "text": "从小处开始：点滴储蓄会汇聚成巨大的自由。"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "text": "Деньги — инструмент свободы, а не цель сама по себе.",
+      "translations": {
+        "en": {
+          "text": "Money is a tool for freedom, not a goal in itself."
+        },
+        "es": {
+          "text": "El dinero es una herramienta para la libertad, no un fin en sí mismo."
+        },
+        "de": {
+          "text": "Geld ist ein Werkzeug für Freiheit, kein Selbstzweck."
+        },
+        "fr": {
+          "text": "L’argent est un outil de liberté, pas une fin en soi."
+        },
+        "zh": {
+          "text": "金钱是获得自由的工具，而不是目的本身。"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "text": "Планируй бюджет заранее, чтобы не решать всё в последнюю минуту.",
+      "translations": {
+        "en": {
+          "text": "Plan your budget ahead so you’re not making decisions at the last minute."
+        },
+        "es": {
+          "text": "Planifica tu presupuesto con antelación para no decidir todo a última hora."
+        },
+        "de": {
+          "text": "Planen Sie Ihr Budget im Voraus, damit Sie nicht alles auf den letzten Drücker entscheiden."
+        },
+        "fr": {
+          "text": "Planifiez votre budget à l’avance pour ne pas tout décider à la dernière minute."
+        },
+        "zh": {
+          "text": "提前规划预算，免得最后一刻才做决定。"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "text": "Свободный месяц возможен только при дисциплине в текущем.",
+      "translations": {
+        "en": {
+          "text": "A free month is possible only through discipline in the current one."
+        },
+        "es": {
+          "text": "Un mes libre solo es posible con disciplina en el mes actual."
+        },
+        "de": {
+          "text": "Ein freier Monat ist nur mit Disziplin im aktuellen Monat möglich."
+        },
+        "fr": {
+          "text": "Un mois libre n’est possible qu’avec de la discipline pendant le mois en cours."
+        },
+        "zh": {
+          "text": "只有在当下保持自律，才能拥有自由的月份。"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "text": "Финансовый учёт показывает правду, а не надежду.",
+      "translations": {
+        "en": {
+          "text": "Financial tracking shows the truth, not wishful thinking."
+        },
+        "es": {
+          "text": "La contabilidad financiera muestra la verdad, no la esperanza."
+        },
+        "de": {
+          "text": "Finanzbuchhaltung zeigt die Wahrheit, nicht die Hoffnung."
+        },
+        "fr": {
+          "text": "Le suivi financier montre la vérité, pas l’espoir."
+        },
+        "zh": {
+          "text": "财务记录呈现的是真相，而不是一厢情愿。"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "text": "Откладывай первым делом, потом расходуй остальное.",
+      "translations": {
+        "en": {
+          "text": "Save first, then spend what’s left."
+        },
+        "es": {
+          "text": "Ahorra primero y luego gasta lo que quede."
+        },
+        "de": {
+          "text": "Sparen Sie zuerst und geben Sie dann den Rest aus."
+        },
+        "fr": {
+          "text": "Épargnez d’abord, dépensez ensuite ce qui reste."
+        },
+        "zh": {
+          "text": "先储蓄，再花剩下的钱。"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "text": "Накопление — это ежедневное мужество.",
+      "translations": {
+        "en": {
+          "text": "Saving is daily courage."
+        },
+        "es": {
+          "text": "Ahorrar es tener valor cada día."
+        },
+        "de": {
+          "text": "Sparen ist täglicher Mut."
+        },
+        "fr": {
+          "text": "Épargner, c’est du courage au quotidien."
+        },
+        "zh": {
+          "text": "储蓄是日复一日的勇气。"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "text": "Без финансовой грамотности нет свободы выбора.",
+      "translations": {
+        "en": {
+          "text": "Without financial literacy, there is no freedom of choice."
+        },
+        "es": {
+          "text": "Sin educación financiera no hay libertad de elección."
+        },
+        "de": {
+          "text": "Ohne Finanzkompetenz gibt es keine Wahlfreiheit."
+        },
+        "fr": {
+          "text": "Sans culture financière, il n’y a pas de liberté de choix."
+        },
+        "zh": {
+          "text": "没有财务素养，就没有选择的自由。"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "text": "Каждый год без инвестиций — это потерянный фрагмент свободы.",
+      "translations": {
+        "en": {
+          "text": "Every year without investing is a lost piece of freedom."
+        },
+        "es": {
+          "text": "Cada año sin inversiones es un fragmento de libertad perdido."
+        },
+        "de": {
+          "text": "Jedes Jahr ohne Investitionen ist ein verlorenes Stück Freiheit."
+        },
+        "fr": {
+          "text": "Chaque année sans investissement est un morceau de liberté perdu."
+        },
+        "zh": {
+          "text": "每虚度一年不投资，就失去了一块自由。"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "text": "Считай свои траты, чтобы контролировать свои деньги.",
+      "translations": {
+        "en": {
+          "text": "Track your spending to stay in control of your money."
+        },
+        "es": {
+          "text": "Controla tus gastos para mantener el control de tu dinero."
+        },
+        "de": {
+          "text": "Verfolgen Sie Ihre Ausgaben, um die Kontrolle über Ihr Geld zu behalten."
+        },
+        "fr": {
+          "text": "Suivez vos dépenses pour garder le contrôle de votre argent."
+        },
+        "zh": {
+          "text": "记录开支，才能掌控你的金钱。"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "text": "Самый богатый человек — тот, кто контролирует свои расходы.",
+      "translations": {
+        "en": {
+          "text": "The richest person is the one who controls their expenses."
+        },
+        "es": {
+          "text": "La persona más rica es la que controla sus gastos."
+        },
+        "de": {
+          "text": "Der reichste Mensch ist derjenige, der seine Ausgaben kontrolliert."
+        },
+        "fr": {
+          "text": "La personne la plus riche est celle qui maîtrise ses dépenses."
+        },
+        "zh": {
+          "text": "最富有的人，是能控制自己开销的人。"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "text": "Инвестиции — это покупка будущего у тех, кто не купил его.",
+      "translations": {
+        "en": {
+          "text": "Investing is buying the future from those who didn’t buy it."
+        },
+        "es": {
+          "text": "Invertir es comprar el futuro a quienes no lo compraron."
+        },
+        "de": {
+          "text": "Investieren heißt, die Zukunft von denen zu kaufen, die sie nicht gekauft haben."
+        },
+        "fr": {
+          "text": "Investir, c’est acheter l’avenir à ceux qui ne l’ont pas acheté."
+        },
+        "zh": {
+          "text": "投资就是从那些没有买入未来的人手中买下未来。"
+        }
+      }
+    },
+    {
+      "id": 26,
+      "text": "Не трать больше, чем заработал, а зарабатывай больше, чем тратил.",
+      "translations": {
+        "en": {
+          "text": "Don’t spend more than you earn — earn more than you spend."
+        },
+        "es": {
+          "text": "No gastes más de lo que ganas; gana más de lo que gastas."
+        },
+        "de": {
+          "text": "Geben Sie nicht mehr aus, als Sie verdienen – verdienen Sie mehr, als Sie ausgeben."
+        },
+        "fr": {
+          "text": "Ne dépensez pas plus que vous ne gagnez : gagnez plus que vous ne dépensez."
+        },
+        "zh": {
+          "text": "不要花得比赚得多，而要赚得比花得多。"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "text": "Финансовый план без исполнения — это только список желаний.",
+      "translations": {
+        "en": {
+          "text": "A financial plan without execution is just a wish list."
+        },
+        "es": {
+          "text": "Un plan financiero sin ejecución es solo una lista de deseos."
+        },
+        "de": {
+          "text": "Ein Finanzplan ohne Umsetzung ist nur eine Wunschliste."
+        },
+        "fr": {
+          "text": "Un plan financier sans exécution n’est qu’une liste de souhaits."
+        },
+        "zh": {
+          "text": "没有执行的财务计划，不过是一张愿望清单。"
+        }
+      }
+    },
+    {
+      "id": 28,
+      "text": "Откладывай 10% — и это уже свобода.",
+      "translations": {
+        "en": {
+          "text": "Save 10% — that alone is freedom."
+        },
+        "es": {
+          "text": "Ahorra el 10% y eso ya es libertad."
+        },
+        "de": {
+          "text": "Sparen Sie 10 % – das allein ist schon Freiheit."
+        },
+        "fr": {
+          "text": "Épargnez 10 % — c’est déjà de la liberté."
+        },
+        "zh": {
+          "text": "存下 10%，这本身就是自由。"
+        }
+      }
+    },
+    {
+      "id": 29,
+      "text": "Доверяй цифрам своего бюджета, а не обещаниям.",
+      "translations": {
+        "en": {
+          "text": "Trust the numbers in your budget, not promises."
+        },
+        "es": {
+          "text": "Confía en los números de tu presupuesto, no en las promesas."
+        },
+        "de": {
+          "text": "Vertrauen Sie den Zahlen Ihres Budgets, nicht Versprechen."
+        },
+        "fr": {
+          "text": "Faites confiance aux chiffres de votre budget, pas aux promesses."
+        },
+        "zh": {
+          "text": "相信预算里的数字，而不是承诺。"
+        }
+      }
+    },
+    {
+      "id": 30,
+      "text": "Порядок в расходах приносит свободу.",
+      "translations": {
+        "en": {
+          "text": "Order in your spending brings freedom."
+        },
+        "es": {
+          "text": "El orden en los gastos trae libertad."
+        },
+        "de": {
+          "text": "Ordnung bei den Ausgaben bringt Freiheit."
+        },
+        "fr": {
+          "text": "L’ordre dans les dépenses apporte la liberté."
+        },
+        "zh": {
+          "text": "开支井然有序，自由随之而来。"
+        }
+      }
+    },
+    {
+      "id": 31,
+      "text": "Помни: 90% богатства строится на 10% дисциплины.",
+      "translations": {
+        "en": {
+          "text": "Remember: 90% of wealth is built on 10% discipline."
+        },
+        "es": {
+          "text": "Recuerda: el 90% de la riqueza se construye con un 10% de disciplina."
+        },
+        "de": {
+          "text": "Denken Sie daran: 90 % des Reichtums beruhen auf 10 % Disziplin."
+        },
+        "fr": {
+          "text": "Souvenez-vous : 90 % de la richesse repose sur 10 % de discipline."
+        },
+        "zh": {
+          "text": "记住：90% 的财富建立在 10% 的自律之上。"
+        }
+      }
+    },
+    {
+      "id": 32,
+      "text": "Начинай копить, пока есть что копить.",
+      "translations": {
+        "en": {
+          "text": "Start saving while you still have something to save."
+        },
+        "es": {
+          "text": "Empieza a ahorrar mientras todavía tengas algo que ahorrar."
+        },
+        "de": {
+          "text": "Fangen Sie an zu sparen, solange es noch etwas zu sparen gibt."
+        },
+        "fr": {
+          "text": "Commencez à épargner pendant que vous avez encore de quoi épargner."
+        },
+        "zh": {
+          "text": "趁还有钱可存的时候，开始储蓄。"
+        }
+      }
+    },
+    {
+      "id": 33,
+      "text": "Бюджет — это карта, а не ограничение.",
+      "translations": {
+        "en": {
+          "text": "A budget is a map, not a restriction."
+        },
+        "es": {
+          "text": "Un presupuesto es un mapa, no una limitación."
+        },
+        "de": {
+          "text": "Ein Budget ist eine Landkarte, keine Einschränkung."
+        },
+        "fr": {
+          "text": "Un budget est une carte, pas une restriction."
+        },
+        "zh": {
+          "text": "预算是地图，而不是束缚。"
+        }
+      }
+    },
+    {
+      "id": 34,
+      "text": "Каждый урок финансовой грамотности — шаг к свободе.",
+      "translations": {
+        "en": {
+          "text": "Every lesson in financial literacy is a step toward freedom."
+        },
+        "es": {
+          "text": "Cada lección de educación financiera es un paso hacia la libertad."
+        },
+        "de": {
+          "text": "Jede Lektion in Finanzkompetenz ist ein Schritt zur Freiheit."
+        },
+        "fr": {
+          "text": "Chaque leçon de culture financière est un pas vers la liberté."
+        },
+        "zh": {
+          "text": "每一堂财务素养课，都是迈向自由的一步。"
+        }
+      }
+    },
+    {
+      "id": 35,
+      "text": "Не ищи богатство — создавай его своими решениями.",
+      "translations": {
+        "en": {
+          "text": "Don’t look for wealth — create it through your decisions."
+        },
+        "es": {
+          "text": "No busques la riqueza: créala con tus decisiones."
+        },
+        "de": {
+          "text": "Suchen Sie nicht nach Reichtum – erschaffen Sie ihn durch Ihre Entscheidungen."
+        },
+        "fr": {
+          "text": "Ne cherchez pas la richesse : créez-la par vos décisions."
+        },
+        "zh": {
+          "text": "不要寻找财富，而要用你的决定去创造它。"
+        }
+      }
+    },
+    {
+      "id": 36,
+      "text": "Финансовая свобода — это способность выбирать, а не желать.",
+      "translations": {
+        "en": {
+          "text": "Financial freedom is the ability to choose, not merely to wish."
+        },
+        "es": {
+          "text": "La libertad financiera es la capacidad de elegir, no solo de desear."
+        },
+        "de": {
+          "text": "Finanzielle Freiheit ist die Fähigkeit zu wählen, nicht bloß zu wünschen."
+        },
+        "fr": {
+          "text": "La liberté financière est la capacité de choisir, pas seulement de désirer."
+        },
+        "zh": {
+          "text": "财务自由是选择的能力，而不只是愿望。"
+        }
+      }
+    },
+    {
+      "id": 37,
+      "text": "Сберегай не остатки, а время свободы.",
+      "translations": {
+        "en": {
+          "text": "Don’t save what’s left over — save time for freedom."
+        },
+        "es": {
+          "text": "No ahorres lo que sobra: ahorra tiempo de libertad."
+        },
+        "de": {
+          "text": "Sparen Sie nicht, was übrig bleibt – sparen Sie Zeit für Freiheit."
+        },
+        "fr": {
+          "text": "N’épargnez pas ce qui reste : épargnez du temps pour la liberté."
+        },
+        "zh": {
+          "text": "不要存剩下的钱，要存下属于自由的时间。"
+        }
+      }
+    },
+    {
+      "id": 38,
+      "text": "Дисциплина в расходах даёт свободу в жизни.",
+      "translations": {
+        "en": {
+          "text": "Discipline in spending gives you freedom in life."
+        },
+        "es": {
+          "text": "La disciplina en los gastos te da libertad en la vida."
+        },
+        "de": {
+          "text": "Disziplin beim Ausgeben schenkt Freiheit im Leben."
+        },
+        "fr": {
+          "text": "La discipline dans les dépenses donne la liberté dans la vie."
+        },
+        "zh": {
+          "text": "开支上的自律，带来生活中的自由。"
+        }
+      }
+    },
+    {
+      "id": 39,
+      "text": "Сначала просчитай, потом трать.",
+      "translations": {
+        "en": {
+          "text": "Do the math first, then spend."
+        },
+        "es": {
+          "text": "Primero calcula, luego gasta."
+        },
+        "de": {
+          "text": "Rechnen Sie zuerst, dann geben Sie aus."
+        },
+        "fr": {
+          "text": "Calculez d’abord, dépensez ensuite."
+        },
+        "zh": {
+          "text": "先算清楚，再花钱。"
+        }
+      }
+    },
+    {
+      "id": 40,
+      "text": "Начисление процентов отвечает на вопрос «что если?».",
+      "translations": {
+        "en": {
+          "text": "Compounding answers the question “what if?”"
+        },
+        "es": {
+          "text": "El interés compuesto responde a la pregunta «¿y si…?»."
+        },
+        "de": {
+          "text": "Der Zinseszins beantwortet die Frage „Was wäre, wenn?“"
+        },
+        "fr": {
+          "text": "Les intérêts composés répondent à la question « et si ? »."
+        },
+        "zh": {
+          "text": "复利回答了“如果……会怎样？”这个问题。"
+        }
+      }
+    },
+    {
+      "id": 41,
+      "text": "Ценность денег видна только в спокойствии.",
+      "translations": {
+        "en": {
+          "text": "The value of money is visible only in peace of mind."
+        },
+        "es": {
+          "text": "El valor del dinero solo se ve en la tranquilidad."
+        },
+        "de": {
+          "text": "Der Wert des Geldes zeigt sich erst in innerer Ruhe."
+        },
+        "fr": {
+          "text": "La valeur de l’argent ne se voit que dans la sérénité."
+        },
+        "zh": {
+          "text": "金钱的价值，只有在内心平静时才看得见。"
+        }
+      }
+    },
+    {
+      "id": 42,
+      "text": "Финансовая грамотность — это навык, который можно развить.",
+      "translations": {
+        "en": {
+          "text": "Financial literacy is a skill you can develop."
+        },
+        "es": {
+          "text": "La educación financiera es una habilidad que se puede desarrollar."
+        },
+        "de": {
+          "text": "Finanzkompetenz ist eine Fähigkeit, die man entwickeln kann."
+        },
+        "fr": {
+          "text": "La culture financière est une compétence que l’on peut développer."
+        },
+        "zh": {
+          "text": "财务素养是一种可以培养的技能。"
+        }
+      }
+    },
+    {
+      "id": 43,
+      "text": "Откладывай больше, когда жизнь кажется тяжёлой.",
+      "translations": {
+        "en": {
+          "text": "Save more when life feels hard."
+        },
+        "es": {
+          "text": "Ahorra más cuando la vida se ponga difícil."
+        },
+        "de": {
+          "text": "Sparen Sie mehr, wenn das Leben schwer erscheint."
+        },
+        "fr": {
+          "text": "Épargnez davantage quand la vie semble difficile."
+        },
+        "zh": {
+          "text": "生活艰难时，更要多存一些。"
+        }
+      }
+    },
+    {
+      "id": 44,
+      "text": "Богатство — это не то, сколько ты заработал, а сколько осталось.",
+      "translations": {
+        "en": {
+          "text": "Wealth isn’t how much you earned — it’s how much you kept."
+        },
+        "es": {
+          "text": "La riqueza no es cuánto ganaste, sino cuánto conservaste."
+        },
+        "de": {
+          "text": "Reichtum ist nicht, wie viel Sie verdient haben, sondern wie viel übrig bleibt."
+        },
+        "fr": {
+          "text": "La richesse, ce n’est pas ce que vous avez gagné, mais ce qu’il vous reste."
+        },
+        "zh": {
+          "text": "财富不在于你赚了多少，而在于你留下了多少。"
+        }
+      }
+    },
+    {
+      "id": 45,
+      "text": "Совершать выбор сегодня — значит инвестировать в свободу.",
+      "translations": {
+        "en": {
+          "text": "Making a choice today means investing in freedom."
+        },
+        "es": {
+          "text": "Elegir hoy es invertir en libertad."
+        },
+        "de": {
+          "text": "Heute eine Entscheidung zu treffen heißt, in Freiheit zu investieren."
+        },
+        "fr": {
+          "text": "Faire un choix aujourd’hui, c’est investir dans la liberté."
+        },
+        "zh": {
+          "text": "今天做出选择，就是投资自由。"
+        }
+      }
+    },
+    {
+      "id": 46,
+      "text": "Каждый рубль, вложенный с умом, — это капитал свободы.",
+      "translations": {
+        "en": {
+          "text": "Every ruble invested wisely is capital for freedom."
+        },
+        "es": {
+          "text": "Cada rublo invertido con inteligencia es capital para la libertad."
+        },
+        "de": {
+          "text": "Jeder klug investierte Rubel ist Kapital für Freiheit."
+        },
+        "fr": {
+          "text": "Chaque rouble investi intelligemment est un capital de liberté."
+        },
+        "zh": {
+          "text": "每一卢布明智的投资，都是自由的资本。"
+        }
+      }
+    },
+    {
+      "id": 47,
+      "text": "Не гонись за большими тратами — гонись за свободой.",
+      "translations": {
+        "en": {
+          "text": "Don’t chase big spending — chase freedom."
+        },
+        "es": {
+          "text": "No persigas grandes gastos: persigue la libertad."
+        },
+        "de": {
+          "text": "Jagen Sie nicht großen Ausgaben nach – jagen Sie der Freiheit nach."
+        },
+        "fr": {
+          "text": "Ne courez pas après les grosses dépenses : courez après la liberté."
+        },
+        "zh": {
+          "text": "不要追求大额消费，要追求自由。"
+        }
+      }
+    },
+    {
+      "id": 48,
+      "text": "Финансовый учёт — это зеркало вашей реальности.",
+      "translations": {
+        "en": {
+          "text": "Financial tracking is a mirror of your reality."
+        },
+        "es": {
+          "text": "La contabilidad financiera es el espejo de tu realidad."
+        },
+        "de": {
+          "text": "Finanzbuchhaltung ist ein Spiegel Ihrer Realität."
+        },
+        "fr": {
+          "text": "Le suivi financier est le miroir de votre réalité."
+        },
+        "zh": {
+          "text": "财务记录是你现实的一面镜子。"
+        }
+      }
+    },
+    {
+      "id": 49,
+      "text": "Начинай копить, пока можешь себе это позволить.",
+      "translations": {
+        "en": {
+          "text": "Start saving while you can still afford to."
+        },
+        "es": {
+          "text": "Empieza a ahorrar mientras aún puedas permitírtelo."
+        },
+        "de": {
+          "text": "Fangen Sie an zu sparen, solange Sie es sich leisten können."
+        },
+        "fr": {
+          "text": "Commencez à épargner tant que vous pouvez vous le permettre."
+        },
+        "zh": {
+          "text": "趁还负担得起，开始储蓄吧。"
+        }
+      }
+    },
+    {
+      "id": 50,
+      "text": "Свобода возможна только через порядок в учёте.",
+      "translations": {
+        "en": {
+          "text": "Freedom is possible only through order in your finances."
+        },
+        "es": {
+          "text": "La libertad solo es posible con orden en las finanzas."
+        },
+        "de": {
+          "text": "Freiheit ist nur mit Ordnung in den Finanzen möglich."
+        },
+        "fr": {
+          "text": "La liberté n’est possible que par l’ordre dans les finances."
+        },
+        "zh": {
+          "text": "只有财务管理井然有序，才可能获得自由。"
+        }
+      }
+    },
+    {
+      "id": 51,
+      "text": "Дисциплина в учёте — залог финансовой тишины.",
+      "translations": {
+        "en": {
+          "text": "Discipline in tracking is the key to financial peace."
+        },
+        "es": {
+          "text": "La disciplina en el registro es la clave de la tranquilidad financiera."
+        },
+        "de": {
+          "text": "Disziplin beim Erfassen ist der Schlüssel zu finanzieller Ruhe."
+        },
+        "fr": {
+          "text": "La discipline dans le suivi est la clé de la sérénité financière."
+        },
+        "zh": {
+          "text": "记账上的自律，是财务安宁的保障。"
+        }
+      }
+    },
+    {
+      "id": 52,
+      "text": "Каждый рубль, вложенный в образование, — вложение в свободу.",
+      "translations": {
+        "en": {
+          "text": "Every ruble invested in education is an investment in freedom."
+        },
+        "es": {
+          "text": "Cada rublo invertido en educación es una inversión en libertad."
+        },
+        "de": {
+          "text": "Jeder in Bildung investierte Rubel ist eine Investition in Freiheit."
+        },
+        "fr": {
+          "text": "Chaque rouble investi dans l’éducation est un investissement dans la liberté."
+        },
+        "zh": {
+          "text": "每一卢布教育投入，都是对自由的投资。"
+        }
+      }
+    },
+    {
+      "id": 53,
+      "text": "Не трать время на сомнения — трать его на накопления.",
+      "translations": {
+        "en": {
+          "text": "Don’t waste time doubting — spend it saving."
+        },
+        "es": {
+          "text": "No pierdas el tiempo dudando: dedícalo a ahorrar."
+        },
+        "de": {
+          "text": "Verschwenden Sie keine Zeit mit Zweifeln – nutzen Sie sie zum Sparen."
+        },
+        "fr": {
+          "text": "Ne perdez pas de temps à douter : consacrez-le à épargner."
+        },
+        "zh": {
+          "text": "不要把时间浪费在犹豫上，把它用来储蓄。"
+        }
+      }
+    },
+    {
+      "id": 54,
+      "text": "Баланс между доходами и расходами даёт свободу выбора.",
+      "translations": {
+        "en": {
+          "text": "A balance between income and expenses gives you freedom of choice."
+        },
+        "es": {
+          "text": "El equilibrio entre ingresos y gastos te da libertad de elección."
+        },
+        "de": {
+          "text": "Die Balance zwischen Einnahmen und Ausgaben schenkt Wahlfreiheit."
+        },
+        "fr": {
+          "text": "L’équilibre entre revenus et dépenses donne la liberté de choix."
+        },
+        "zh": {
+          "text": "收支平衡带来选择的自由。"
+        }
+      }
+    },
+    {
+      "id": 55,
+      "text": "Свобода выбора возможна только при знании своих финансов.",
+      "translations": {
+        "en": {
+          "text": "Freedom of choice is possible only when you know your finances."
+        },
+        "es": {
+          "text": "La libertad de elección solo es posible si conoces tus finanzas."
+        },
+        "de": {
+          "text": "Wahlfreiheit ist nur möglich, wenn man seine Finanzen kennt."
+        },
+        "fr": {
+          "text": "La liberté de choix n’est possible que si vous connaissez vos finances."
+        },
+        "zh": {
+          "text": "只有了解自己的财务状况，才能拥有选择的自由。"
+        }
+      }
+    },
+    {
+      "id": 56,
+      "text": "Инвестиции в будущее требуют действий сегодня.",
+      "translations": {
+        "en": {
+          "text": "Investing in the future requires action today."
+        },
+        "es": {
+          "text": "Invertir en el futuro exige actuar hoy."
+        },
+        "de": {
+          "text": "In die Zukunft zu investieren erfordert Handeln heute."
+        },
+        "fr": {
+          "text": "Investir dans l’avenir exige d’agir aujourd’hui."
+        },
+        "zh": {
+          "text": "投资未来，需要今天就行动。"
+        }
+      }
+    },
+    {
+      "id": 57,
+      "text": "Сумма небольших накоплений — это великая свобода.",
+      "translations": {
+        "en": {
+          "text": "A collection of small savings adds up to great freedom."
+        },
+        "es": {
+          "text": "La suma de pequeños ahorros es una gran libertad."
+        },
+        "de": {
+          "text": "Die Summe kleiner Ersparnisse ist große Freiheit."
+        },
+        "fr": {
+          "text": "La somme de petites économies, c’est une grande liberté."
+        },
+        "zh": {
+          "text": "点滴储蓄的总和，就是巨大的自由。"
+        }
+      }
+    },
+    {
+      "id": 58,
+      "text": "Финансовый учёт показывает путь к мечте.",
+      "translations": {
+        "en": {
+          "text": "Financial tracking shows the path to your dream."
+        },
+        "es": {
+          "text": "La contabilidad financiera muestra el camino hacia tu sueño."
+        },
+        "de": {
+          "text": "Finanzbuchhaltung zeigt den Weg zum Traum."
+        },
+        "fr": {
+          "text": "Le suivi financier montre le chemin vers votre rêve."
+        },
+        "zh": {
+          "text": "财务记录指明通往梦想的道路。"
+        }
+      }
+    },
+    {
+      "id": 59,
+      "text": "Не откладывай всё сразу, но откладывай что-то.",
+      "translations": {
+        "en": {
+          "text": "Don’t put everything off — but do save something."
+        },
+        "es": {
+          "text": "No lo aplaces todo, pero ahorra algo."
+        },
+        "de": {
+          "text": "Schieben Sie nicht alles auf – aber sparen Sie etwas."
+        },
+        "fr": {
+          "text": "Ne remettez pas tout à plus tard, mais épargnez quelque chose."
+        },
+        "zh": {
+          "text": "不要把一切都往后拖，但一定要存下一些。"
+        }
+      }
+    },
+    {
+      "id": 60,
+      "text": "Помни: деньги могут уйти, а навыки останутся.",
+      "translations": {
+        "en": {
+          "text": "Remember: money can disappear, but skills stay with you."
+        },
+        "es": {
+          "text": "Recuerda: el dinero puede irse, pero las habilidades se quedan."
+        },
+        "de": {
+          "text": "Denken Sie daran: Geld kann verschwinden, Fähigkeiten bleiben."
+        },
+        "fr": {
+          "text": "Souvenez-vous : l’argent peut partir, mais les compétences restent."
+        },
+        "zh": {
+          "text": "记住：钱可能会消失，但技能会留下。"
+        }
+      }
+    },
+    {
+      "id": 61,
+      "text": "Свобода — это когда расходы работают на вас, а не против вас.",
+      "translations": {
+        "en": {
+          "text": "Freedom is when your expenses work for you, not against you."
+        },
+        "es": {
+          "text": "La libertad es cuando tus gastos trabajan para ti, no contra ti."
+        },
+        "de": {
+          "text": "Freiheit ist, wenn Ihre Ausgaben für Sie arbeiten und nicht gegen Sie."
+        },
+        "fr": {
+          "text": "La liberté, c’est quand vos dépenses travaillent pour vous, pas contre vous."
+        },
+        "zh": {
+          "text": "自由，就是让支出为你所用，而不是与你作对。"
+        }
+      }
+    },
+    {
+      "id": 62,
+      "text": "Каждый правильный выбор сегодня — инвестиция в свободу.",
+      "translations": {
+        "en": {
+          "text": "Every right choice today is an investment in freedom."
+        },
+        "es": {
+          "text": "Cada elección correcta de hoy es una inversión en libertad."
+        },
+        "de": {
+          "text": "Jede richtige Entscheidung heute ist eine Investition in Freiheit."
+        },
+        "fr": {
+          "text": "Chaque bon choix aujourd’hui est un investissement dans la liberté."
+        },
+        "zh": {
+          "text": "今天每一个正确的选择，都是对自由的投资。"
+        }
+      }
+    },
+    {
+      "id": 63,
+      "text": "Бюджет — это свобода от внезапных проблем.",
+      "translations": {
+        "en": {
+          "text": "A budget is freedom from sudden problems."
+        },
+        "es": {
+          "text": "Un presupuesto es libertad frente a los problemas repentinos."
+        },
+        "de": {
+          "text": "Ein Budget ist Freiheit von plötzlichen Problemen."
+        },
+        "fr": {
+          "text": "Un budget, c’est la liberté face aux problèmes imprévus."
+        },
+        "zh": {
+          "text": "预算让你摆脱突如其来的麻烦。"
+        }
+      }
+    },
+    {
+      "id": 64,
+      "text": "Начинай с главного: откладывай в первую очередь.",
+      "translations": {
+        "en": {
+          "text": "Start with what matters most: save first."
+        },
+        "es": {
+          "text": "Empieza por lo más importante: ahorra primero."
+        },
+        "de": {
+          "text": "Fangen Sie mit dem Wichtigsten an: Sparen Sie zuerst."
+        },
+        "fr": {
+          "text": "Commencez par l’essentiel : épargnez d’abord."
+        },
+        "zh": {
+          "text": "从最重要的事开始：先储蓄。"
+        }
+      }
+    },
+    {
+      "id": 65,
+      "text": "Секрет финансовой стабильности — в регулярных действиях.",
+      "translations": {
+        "en": {
+          "text": "The secret to financial stability is regular action."
+        },
+        "es": {
+          "text": "El secreto de la estabilidad financiera está en la acción regular."
+        },
+        "de": {
+          "text": "Das Geheimnis finanzieller Stabilität liegt in regelmäßigem Handeln."
+        },
+        "fr": {
+          "text": "Le secret de la stabilité financière réside dans des actions régulières."
+        },
+        "zh": {
+          "text": "财务稳定的秘诀在于持续行动。"
+        }
+      }
+    },
+    {
+      "id": 66,
+      "text": "Не гонись за быстрыми деньгами — гонись за свободой.",
+      "translations": {
+        "en": {
+          "text": "Don’t chase quick money — chase freedom."
+        },
+        "es": {
+          "text": "No persigas el dinero fácil: persigue la libertad."
+        },
+        "de": {
+          "text": "Jagen Sie nicht schnellem Geld nach – jagen Sie der Freiheit nach."
+        },
+        "fr": {
+          "text": "Ne courez pas après l’argent facile : courez après la liberté."
+        },
+        "zh": {
+          "text": "不要追逐快钱，要追求自由。"
+        }
+      }
+    },
+    {
+      "id": 67,
+      "text": "Финансовая грамотность — это свобода.",
+      "translations": {
+        "en": {
+          "text": "Financial literacy is freedom."
+        },
+        "es": {
+          "text": "La educación financiera es libertad."
+        },
+        "de": {
+          "text": "Finanzkompetenz ist Freiheit."
+        },
+        "fr": {
+          "text": "La culture financière, c’est la liberté."
+        },
+        "zh": {
+          "text": "财务素养就是自由。"
+        }
+      }
+    },
+    {
+      "id": 68,
+      "text": "Каждый урок экономики — шаг к финансовой свободе.",
+      "translations": {
+        "en": {
+          "text": "Every economics lesson is a step toward financial freedom."
+        },
+        "es": {
+          "text": "Cada lección de economía es un paso hacia la libertad financiera."
+        },
+        "de": {
+          "text": "Jede Lektion in Wirtschaft ist ein Schritt zur finanziellen Freiheit."
+        },
+        "fr": {
+          "text": "Chaque leçon d’économie est un pas vers la liberté financière."
+        },
+        "zh": {
+          "text": "每一堂经济学课，都是迈向财务自由的一步。"
+        }
+      }
+    },
+    {
+      "id": 69,
+      "text": "Сберегай, когда хочешь выбирать.",
+      "translations": {
+        "en": {
+          "text": "Save while you still want to have a choice."
+        },
+        "es": {
+          "text": "Ahorra cuando aún quieras poder elegir."
+        },
+        "de": {
+          "text": "Sparen Sie, solange Sie noch wählen möchten."
+        },
+        "fr": {
+          "text": "Épargnez tant que vous voulez encore avoir le choix."
+        },
+        "zh": {
+          "text": "趁你还想拥有选择权时，开始储蓄吧。"
+        }
+      }
+    },
+    {
+      "id": 70,
+      "text": "Цифры говорят правду о вашем финансовом состоянии.",
+      "translations": {
+        "en": {
+          "text": "Numbers tell the truth about your financial situation."
+        },
+        "es": {
+          "text": "Los números dicen la verdad sobre tu situación financiera."
+        },
+        "de": {
+          "text": "Zahlen sagen die Wahrheit über Ihre finanzielle Lage."
+        },
+        "fr": {
+          "text": "Les chiffres disent la vérité sur votre situation financière."
+        },
+        "zh": {
+          "text": "数字会如实反映你的财务状况。"
+        }
+      }
+    },
+    {
+      "id": 71,
+      "text": "Начни с малого, но начни.",
+      "translations": {
+        "en": {
+          "text": "Start small — but start."
+        },
+        "es": {
+          "text": "Empieza poco a poco, pero empieza."
+        },
+        "de": {
+          "text": "Fangen Sie klein an – aber fangen Sie an."
+        },
+        "fr": {
+          "text": "Commencez petit, mais commencez."
+        },
+        "zh": {
+          "text": "从点滴开始，但一定要开始。"
+        }
+      }
+    },
+    {
+      "id": 72,
+      "text": "Дисциплина в расходах — свобода в жизни.",
+      "translations": {
+        "en": {
+          "text": "Discipline in spending is freedom in life."
+        },
+        "es": {
+          "text": "Disciplina en los gastos es libertad en la vida."
+        },
+        "de": {
+          "text": "Disziplin beim Ausgeben ist Freiheit im Leben."
+        },
+        "fr": {
+          "text": "La discipline dans les dépenses, c’est la liberté dans la vie."
+        },
+        "zh": {
+          "text": "开支自律，生活自由。"
+        }
+      }
+    },
+    {
+      "id": 73,
+      "text": "Учёт без порядка — пустой счёт.",
+      "translations": {
+        "en": {
+          "text": "Tracking without order is an empty account."
+        },
+        "es": {
+          "text": "Llevar cuentas sin orden es una cuenta vacía."
+        },
+        "de": {
+          "text": "Buchhaltung ohne Ordnung ist ein leeres Konto."
+        },
+        "fr": {
+          "text": "Tenir des comptes sans ordre, c’est un compte vide."
+        },
+        "zh": {
+          "text": "没有条理的记账，只是一本空账。"
+        }
+      }
+    },
+    {
+      "id": 74,
+      "text": "Каждый рубль, вложенный в будущее, — это свобода сегодня.",
+      "translations": {
+        "en": {
+          "text": "Every ruble invested in the future is freedom today."
+        },
+        "es": {
+          "text": "Cada rublo invertido en el futuro es libertad hoy."
+        },
+        "de": {
+          "text": "Jeder in die Zukunft investierte Rubel ist Freiheit heute."
+        },
+        "fr": {
+          "text": "Chaque rouble investi dans l’avenir est de la liberté aujourd’hui."
+        },
+        "zh": {
+          "text": "每一卢布对未来的投资，都是今天的自由。"
+        }
+      }
+    },
+    {
+      "id": 75,
+      "text": "Не сравнивай своё начало с чужим пиком.",
+      "translations": {
+        "en": {
+          "text": "Don’t compare your beginning to someone else’s peak."
+        },
+        "es": {
+          "text": "No compares tu comienzo con el mejor momento de otra persona."
+        },
+        "de": {
+          "text": "Vergleichen Sie Ihren Anfang nicht mit dem Höhepunkt eines anderen."
+        },
+        "fr": {
+          "text": "Ne comparez pas votre début avec le sommet de quelqu’un d’autre."
+        },
+        "zh": {
+          "text": "不要拿自己的起点去比别人的巅峰。"
+        }
+      }
+    },
+    {
+      "id": 76,
+      "text": "Копи, пока можешь, — потом будет поздно.",
+      "translations": {
+        "en": {
+          "text": "Save while you can — later it will be too late."
+        },
+        "es": {
+          "text": "Ahorra mientras puedas: después será demasiado tarde."
+        },
+        "de": {
+          "text": "Sparen Sie, solange Sie können – später ist es zu spät."
+        },
+        "fr": {
+          "text": "Épargnez tant que vous pouvez — plus tard, il sera trop tard."
+        },
+        "zh": {
+          "text": "能存的时候赶紧存，以后就晚了。"
+        }
+      }
+    },
+    {
+      "id": 77,
+      "text": "Помни: 1% дисциплины даёт 99% результата.",
+      "translations": {
+        "en": {
+          "text": "Remember: 1% discipline brings 99% of the results."
+        },
+        "es": {
+          "text": "Recuerda: el 1% de disciplina produce el 99% del resultado."
+        },
+        "de": {
+          "text": "Denken Sie daran: 1 % Disziplin bringt 99 % des Ergebnisses."
+        },
+        "fr": {
+          "text": "Souvenez-vous : 1 % de discipline donne 99 % du résultat."
+        },
+        "zh": {
+          "text": "记住：1% 的自律带来 99% 的成果。"
+        }
+      }
+    },
+    {
+      "id": 78,
+      "text": "Откладывай больше, когда жизнь кажется тяжёлой.",
+      "translations": {
+        "en": {
+          "text": "Save more when life feels difficult."
+        },
+        "es": {
+          "text": "Ahorra más cuando la vida parezca difícil."
+        },
+        "de": {
+          "text": "Sparen Sie mehr, wenn das Leben schwer erscheint."
+        },
+        "fr": {
+          "text": "Épargnez davantage quand la vie semble difficile."
+        },
+        "zh": {
+          "text": "生活艰难时，更要多存一些。"
+        }
+      }
+    },
+    {
+      "id": 79,
+      "text": "Финансовый учёт — это зеркало реальности.",
+      "translations": {
+        "en": {
+          "text": "Financial tracking is a mirror of reality."
+        },
+        "es": {
+          "text": "La contabilidad financiera es el espejo de la realidad."
+        },
+        "de": {
+          "text": "Finanzbuchhaltung ist ein Spiegel der Realität."
+        },
+        "fr": {
+          "text": "Le suivi financier est le miroir de la réalité."
+        },
+        "zh": {
+          "text": "财务记录是现实的一面镜子。"
+        }
+      }
+    },
+    {
+      "id": 80,
+      "text": "Сумма небольших действий — это великая свобода.",
+      "translations": {
+        "en": {
+          "text": "A sum of small actions adds up to great freedom."
+        },
+        "es": {
+          "text": "La suma de pequeñas acciones es una gran libertad."
+        },
+        "de": {
+          "text": "Die Summe kleiner Schritte ist große Freiheit."
+        },
+        "fr": {
+          "text": "La somme de petits gestes, c’est une grande liberté."
+        },
+        "zh": {
+          "text": "点滴行动的总和，就是巨大的自由。"
+        }
+      }
+    },
+    {
+      "id": 81,
+      "text": "Лучше отложить часть, чем ничего.",
+      "translations": {
+        "en": {
+          "text": "Better to save a part than nothing at all."
+        },
+        "es": {
+          "text": "Mejor ahorrar una parte que nada."
+        },
+        "de": {
+          "text": "Besser einen Teil sparen als gar nichts."
+        },
+        "fr": {
+          "text": "Mieux vaut épargner une partie que rien du tout."
+        },
+        "zh": {
+          "text": "存下一部分，总比什么都不存好。"
+        }
+      }
+    },
+    {
+      "id": 82,
+      "text": "Секрет финансового благополучия — регулярность.",
+      "translations": {
+        "en": {
+          "text": "The secret to financial well-being is consistency."
+        },
+        "es": {
+          "text": "El secreto del bienestar financiero es la constancia."
+        },
+        "de": {
+          "text": "Das Geheimnis finanziellen Wohlbefindens ist Beständigkeit."
+        },
+        "fr": {
+          "text": "Le secret du bien-être financier, c’est la régularité."
+        },
+        "zh": {
+          "text": "财务幸福的秘诀在于持之以恒。"
+        }
+      }
+    },
+    {
+      "id": 83,
+      "text": "Свобода — это когда не нужно откладывать на последнюю минуту.",
+      "translations": {
+        "en": {
+          "text": "Freedom is not having to put things off until the last minute."
+        },
+        "es": {
+          "text": "La libertad es no tener que dejarlo todo para el último minuto."
+        },
+        "de": {
+          "text": "Freiheit ist, nichts auf die letzte Minute verschieben zu müssen."
+        },
+        "fr": {
+          "text": "La liberté, c’est ne pas avoir à tout remettre à la dernière minute."
+        },
+        "zh": {
+          "text": "自由，就是不必把任何事拖到最后一刻。"
+        }
+      }
+    },
+    {
+      "id": 84,
+      "text": "Правильный выбор сегодня — инвестиция в свободу завтра.",
+      "translations": {
+        "en": {
+          "text": "The right choice today is an investment in tomorrow’s freedom."
+        },
+        "es": {
+          "text": "La elección correcta hoy es una inversión en la libertad de mañana."
+        },
+        "de": {
+          "text": "Die richtige Entscheidung heute ist eine Investition in die Freiheit von morgen."
+        },
+        "fr": {
+          "text": "Le bon choix aujourd’hui est un investissement dans la liberté de demain."
+        },
+        "zh": {
+          "text": "今天正确的选择，是对明天自由的投资。"
+        }
+      }
+    },
+    {
+      "id": 85,
+      "text": "Бюджет — защита от внезапных проблем.",
+      "translations": {
+        "en": {
+          "text": "A budget is protection against unexpected problems."
+        },
+        "es": {
+          "text": "Un presupuesto es protección contra problemas inesperados."
+        },
+        "de": {
+          "text": "Ein Budget ist Schutz vor unerwarteten Problemen."
+        },
+        "fr": {
+          "text": "Un budget est une protection contre les problèmes imprévus."
+        },
+        "zh": {
+          "text": "预算是抵御突发问题的保护伞。"
+        }
+      }
+    },
+    {
+      "id": 86,
+      "text": "Главное — начать откладывать.",
+      "translations": {
+        "en": {
+          "text": "The main thing is to start saving."
+        },
+        "es": {
+          "text": "Lo principal es empezar a ahorrar."
+        },
+        "de": {
+          "text": "Die Hauptsache ist, mit dem Sparen anzufangen."
+        },
+        "fr": {
+          "text": "L’essentiel est de commencer à épargner."
+        },
+        "zh": {
+          "text": "最重要的是开始储蓄。"
+        }
+      }
+    },
+    {
+      "id": 87,
+      "text": "Регулярность накоплений рождает стабильность.",
+      "translations": {
+        "en": {
+          "text": "Regular saving creates stability."
+        },
+        "es": {
+          "text": "La regularidad en el ahorro genera estabilidad."
+        },
+        "de": {
+          "text": "Regelmäßiges Sparen schafft Stabilität."
+        },
+        "fr": {
+          "text": "La régularité de l’épargne crée la stabilité."
+        },
+        "zh": {
+          "text": "定期储蓄，带来稳定。"
+        }
+      }
+    },
+    {
+      "id": 88,
+      "text": "Свобода доступна тем, кто готов планировать.",
+      "translations": {
+        "en": {
+          "text": "Freedom is available to those ready to plan."
+        },
+        "es": {
+          "text": "La libertad está al alcance de quienes están dispuestos a planificar."
+        },
+        "de": {
+          "text": "Freiheit steht denen offen, die bereit sind zu planen."
+        },
+        "fr": {
+          "text": "La liberté est accessible à ceux qui sont prêts à planifier."
+        },
+        "zh": {
+          "text": "自由属于愿意规划的人。"
+        }
+      }
+    },
+    {
+      "id": 89,
+      "text": "Финансовая грамотность — это свобода выбора.",
+      "translations": {
+        "en": {
+          "text": "Financial literacy is freedom of choice."
+        },
+        "es": {
+          "text": "La educación financiera es libertad de elección."
+        },
+        "de": {
+          "text": "Finanzkompetenz ist Wahlfreiheit."
+        },
+        "fr": {
+          "text": "La culture financière, c’est la liberté de choix."
+        },
+        "zh": {
+          "text": "财务素养就是选择的自由。"
+        }
+      }
+    },
+    {
+      "id": 90,
+      "text": "Экономика денег учит главному: планировать.",
+      "translations": {
+        "en": {
+          "text": "The economics of money teaches the most important thing: to plan."
+        },
+        "es": {
+          "text": "La economía del dinero enseña lo más importante: planificar."
+        },
+        "de": {
+          "text": "Die Ökonomie des Geldes lehrt das Wichtigste: planen."
+        },
+        "fr": {
+          "text": "L’économie de l’argent enseigne l’essentiel : planifier."
+        },
+        "zh": {
+          "text": "金钱的经济学教会我们最重要的事：做规划。"
+        }
+      }
+    },
+    {
+      "id": 91,
+      "text": "Каждое решение о бюджете — выбор в пользу свободы.",
+      "translations": {
+        "en": {
+          "text": "Every budget decision is a choice in favor of freedom."
+        },
+        "es": {
+          "text": "Cada decisión presupuestaria es una elección a favor de la libertad."
+        },
+        "de": {
+          "text": "Jede Budgetentscheidung ist eine Entscheidung für die Freiheit."
+        },
+        "fr": {
+          "text": "Chaque décision budgétaire est un choix en faveur de la liberté."
+        },
+        "zh": {
+          "text": "每一个预算决定，都是对自由的选择。"
+        }
+      }
+    },
+    {
+      "id": 92,
+      "text": "Учёт без честности бесполезен.",
+      "translations": {
+        "en": {
+          "text": "Tracking without honesty is useless."
+        },
+        "es": {
+          "text": "Llevar cuentas sin honestidad es inútil."
+        },
+        "de": {
+          "text": "Buchhaltung ohne Ehrlichkeit ist nutzlos."
+        },
+        "fr": {
+          "text": "Tenir des comptes sans honnêteté est inutile."
+        },
+        "zh": {
+          "text": "不诚实的记账毫无意义。"
+        }
+      }
+    },
+    {
+      "id": 93,
+      "text": "Маленький старт сегодня — большая свобода завтра.",
+      "translations": {
+        "en": {
+          "text": "A small start today is big freedom tomorrow."
+        },
+        "es": {
+          "text": "Un pequeño comienzo hoy es una gran libertad mañana."
+        },
+        "de": {
+          "text": "Ein kleiner Anfang heute ist große Freiheit morgen."
+        },
+        "fr": {
+          "text": "Un petit début aujourd’hui, c’est une grande liberté demain."
+        },
+        "zh": {
+          "text": "今天的小小开始，是明天的大大自由。"
+        }
+      }
+    },
+    {
+      "id": 94,
+      "text": "Свобода в жизни начинается с дисциплины в расходах.",
+      "translations": {
+        "en": {
+          "text": "Freedom in life begins with discipline in spending."
+        },
+        "es": {
+          "text": "La libertad en la vida empieza con la disciplina en los gastos."
+        },
+        "de": {
+          "text": "Freiheit im Leben beginnt mit Disziplin beim Ausgeben."
+        },
+        "fr": {
+          "text": "La liberté dans la vie commence par la discipline dans les dépenses."
+        },
+        "zh": {
+          "text": "生活中的自由，始于开支上的自律。"
+        }
+      }
+    },
+    {
+      "id": 95,
+      "text": "Финансовая грамотность без практики не работает.",
+      "translations": {
+        "en": {
+          "text": "Financial literacy without practice doesn’t work."
+        },
+        "es": {
+          "text": "La educación financiera sin práctica no funciona."
+        },
+        "de": {
+          "text": "Finanzkompetenz ohne Praxis funktioniert nicht."
+        },
+        "fr": {
+          "text": "La culture financière sans pratique ne fonctionne pas."
+        },
+        "zh": {
+          "text": "没有实践的财务素养毫无用处。"
+        }
+      }
+    },
+    {
+      "id": 96,
+      "text": "Откладывай, пока можешь, — потом будет поздно.",
+      "translations": {
+        "en": {
+          "text": "Save while you can — later it will be too late."
+        },
+        "es": {
+          "text": "Ahorra mientras puedas: después será tarde."
+        },
+        "de": {
+          "text": "Sparen Sie, solange Sie können – später ist es zu spät."
+        },
+        "fr": {
+          "text": "Épargnez tant que vous pouvez — plus tard, il sera trop tard."
+        },
+        "zh": {
+          "text": "能存的时候赶紧存，以后就晚了。"
+        }
+      }
+    },
+    {
+      "id": 97,
+      "text": "Каждый урок бухгалтерии приближает к свободе.",
+      "translations": {
+        "en": {
+          "text": "Every accounting lesson brings you closer to freedom."
+        },
+        "es": {
+          "text": "Cada lección de contabilidad te acerca a la libertad."
+        },
+        "de": {
+          "text": "Jede Lektion in Buchhaltung bringt Sie der Freiheit näher."
+        },
+        "fr": {
+          "text": "Chaque leçon de comptabilité vous rapproche de la liberté."
+        },
+        "zh": {
+          "text": "每一堂会计课，都让你离自由更近一步。"
+        }
+      }
+    },
+    {
+      "id": 98,
+      "text": "Не откладывай всё, но откладывай регулярно.",
+      "translations": {
+        "en": {
+          "text": "Don’t put everything off — but save regularly."
+        },
+        "es": {
+          "text": "No lo aplaces todo, pero ahorra con regularidad."
+        },
+        "de": {
+          "text": "Schieben Sie nicht alles auf – aber sparen Sie regelmäßig."
+        },
+        "fr": {
+          "text": "Ne remettez pas tout à plus tard, mais épargnez régulièrement."
+        },
+        "zh": {
+          "text": "不要什么都往后拖，但要定期储蓄。"
+        }
+      }
+    },
+    {
+      "id": 99,
+      "text": "Секрет накоплений — в повторении.",
+      "translations": {
+        "en": {
+          "text": "The secret of saving is repetition."
+        },
+        "es": {
+          "text": "El secreto del ahorro está en la repetición."
+        },
+        "de": {
+          "text": "Das Geheimnis des Sparens liegt in der Wiederholung."
+        },
+        "fr": {
+          "text": "Le secret de l’épargne, c’est la répétition."
+        },
+        "zh": {
+          "text": "储蓄的秘诀在于重复。"
+        }
+      }
+    },
+    {
+      "id": 100,
+      "text": "Свобода рождается из дисциплины в расходах.",
+      "translations": {
+        "en": {
+          "text": "Freedom is born from discipline in spending."
+        },
+        "es": {
+          "text": "La libertad nace de la disciplina en los gastos."
+        },
+        "de": {
+          "text": "Freiheit entsteht aus Disziplin beim Ausgeben."
+        },
+        "fr": {
+          "text": "La liberté naît de la discipline dans les dépenses."
+        },
+        "zh": {
+          "text": "自由源于开支上的自律。"
+        }
+      }
+    }
   ]
 }
